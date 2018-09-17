@@ -3,13 +3,13 @@ Bienvenido al wiki de ##<nombre pendiente> Tienditas de la Esquina!
 
 ## Epic 1: Analizar y Recomendar POS para tienditas de la esquina
 * Story 1  (Analizar opciones de POS Point Of Sale  - Puntos de Venta)   
-* ##[Asignado a: Carlos]
+* ## [Asignado a: Carlos]
 * Story 2  (Seleccionar el POS Point Of Sale  - Puntos de Venta)   
-* ##[Asignado a: Carlos]
+* ## [Asignado a: Carlos]
 
 
 ## Epic 2: Diseño y Registro de Nombre y Marca  para tienditas de la esquina
-* Story 1  (Diseño de Logo y Nombre )  [Asignado a: Felipe, Jesus]
+* Story 1  (Diseño de Logo y Nombre )  ## [Asignado a: Felipe, Jesus]
 * Story 2  (Diseño de Logo y Nombre )  [Asignado a: Felipe, Jesus]
 * Story 3 (Registro de Marca )  [Asignado a: Felipe, Jesus]
 
