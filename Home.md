@@ -27,7 +27,9 @@ Bienvenido al wiki de Youtochi Tienditas de la Esquina!
 * Features and Notes for next Interaction [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Features-for-the-Future)
 
 ## Epic 6: Diseñar  Mobile App  Youtochi Tienditas de la esquina  [Clientes]
-
+* Spring 1 - Stories  [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Agile-Stories-for-First-Spring)
+* ## Features for the Future  !
+* Features and Notes for next Interaction [Ver](https://github.com/czendee/robotDeMuchasBolas/wiki/Features-for-the-Future)
 ## Epic 7: Definir Modelo y Manual de Operacion Youtochi Tienditas de la esquina [Dueños]
 
 ## Epic : Definir Modelo y Manual de Operacion Youtochi Tienditas de la esquina  [Clientes]
