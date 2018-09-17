@@ -9,7 +9,7 @@ Bienvenido al wiki de ##<nombre pendiente> Tienditas de la Esquina!
 
 
 ## Epic 2: Diseño y Registro de Nombre y Marca  para tienditas de la esquina
-* Story 1  (Diseño de Logo y Nombre )  ## [Asignado a: Felipe, Jesus]
+* Story 1  (Diseño de Logo y Nombre )  * ##  [Asignado a: Felipe, Jesus]
 * Story 2  (Diseño de Logo y Nombre )  [Asignado a: Felipe, Jesus]
 * Story 3 (Registro de Marca )  [Asignado a: Felipe, Jesus]
 
